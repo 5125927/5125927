@@ -34,4 +34,10 @@ PC 端计时悬浮窗：监管者技能、天赋与修机时间的**场外记录
 - B 站：<https://space.bilibili.com/351889122>
 - Gitee 镜像：<https://gitee.com/xiansuanfun>
 
+## 支持
+
+这些工具都是我自己熬夜贴钱在做，更新一直免费，也不会因为有没有人支持就锁起来。如果你觉得有用，可以在这里支持我继续做下去。
+
+- 爱发电：<https://afdian.com/a/xiansuanfun>
+
 —— 欧阳
